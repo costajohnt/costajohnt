@@ -1,13 +1,9 @@
-<div align="center">
-
 Hi, I'm John. I build developer tools and contribute to the ones I use.
-
-</div>
 
 I'm a principal engineer at HPE. Most of my open source time goes to terminal tools and tooling for coding agents.
 
 - I'm the second most active contributor to [Ink](https://github.com/vadimdemedes/ink), the React renderer for terminal apps, with more than 90 merged pull requests on rendering, resize handling, input and performance.
-- [rbcop](https://github.com/costajohnt/rbcop) is RuboCop rewritten in Rust. It produces identical output and runs about 14x faster in CI.
+- [rbcop](https://github.com/costajohnt/rbcop) is RuboCop rewritten in Rust. Same config, same output, and 20x to 25x faster in CI on projects where it covers every enabled cop.
 - [oss-autopilot](https://github.com/costajohnt/oss-autopilot) is a Claude Code plugin and MCP server for keeping up with your open source pull requests.
 - [fleetview](https://github.com/costajohnt/fleetview) puts all your background coding agents on one terminal screen.
 - [groovyfmt](https://github.com/costajohnt/groovyfmt) is a fast formatter for Groovy, Gradle build scripts and Jenkinsfiles.
@@ -21,6 +17,6 @@ I'm a principal engineer at HPE. Most of my open source time goes to terminal to
   </picture>
 </a>
 
-[jcosta.tech](https://jcosta.tech)
+[jcosta.tech](https://jcosta.tech) · [Writing](https://jcosta.tech/writing/) · [LinkedIn](https://www.linkedin.com/in/costajohnt)
 
 </div>
