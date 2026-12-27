@@ -88,6 +88,10 @@ def main():
     span = max((d1 - d0).days, 1)
     GY = max(y + r for x, y, r, *_ in placed) + 50
     GH, X0, X1 = 70, 60, W - 60
+    # the spiral can outgrow the canvas, so fit the viewBox to the circles (+2 for the ring stroke)
+    left = min(0, min(x - r for x, y, r, *_ in placed) - 2)
+    right = max(W, max(x + r for x, y, r, *_ in placed) + 2)
+    top = min(0, min(y - r for x, y, r, *_ in placed) - 2)
     c = sum(d < "2026-01-01" for d in dates)
     pts = [(X0, GY + GH)]
     for d in dates:
@@ -99,7 +103,7 @@ def main():
 
     for theme, t in THEMES.items():
         o = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-             f'viewBox="0 0 {W} {GY + GH + 50:.0f}" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">',
+             f'viewBox="{left:.1f} {top:.1f} {right - left:.1f} {GY + GH + 50 - top:.1f}" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">',
              f'<title>{len(prs)} merged pull requests across {len(repos)} open source projects</title><defs>']
         o += [f'<clipPath id="c{i}"><circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}"/></clipPath>'
               for i, (x, y, r, *_) in enumerate(placed)]
