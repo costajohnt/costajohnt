@@ -4,9 +4,10 @@ I'm a principal engineer at HPE. Most of my open source time goes to terminal to
 
 - I'm the second most active contributor to [Ink](https://github.com/vadimdemedes/ink), the React renderer for terminal apps, with more than 90 merged pull requests on rendering, resize handling, input and performance.
 - [rbcop](https://github.com/costajohnt/rbcop) is RuboCop rewritten in Rust. Same config, same output, and 20x to 25x faster in CI on projects where it covers every enabled cop.
-- [oss-autopilot](https://github.com/costajohnt/oss-autopilot) is a Claude Code plugin and MCP server for keeping up with your open source pull requests.
+- [oss-autopilot](https://github.com/costajohnt/oss-autopilot) is a Claude Code plugin, MCP server and CLI that finds issues likely to get merged and keeps your open pull requests moving.
 - [fleetview](https://github.com/costajohnt/fleetview) puts all your background coding agents on one terminal screen.
 - [groovyfmt](https://github.com/costajohnt/groovyfmt) is a fast formatter for Groovy, Gradle build scripts and Jenkinsfiles.
+- [SoundCompass](https://github.com/costajohnt/SoundCompass) is an iOS app that helps people with single-sided deafness tell where a sound is coming from, using the iPhone's microphone array.
 
 <div align="center">
 
